@@ -19,7 +19,7 @@ scripts/render_report.py      PDF 分页与版面越界检查
 tests/                       验收条款与负向对照测试
 docs/brand-personality.md     渲染产物：Markdown 版规范
 docs/checks/ac-states.log     验收条款逐条取证记录
-dist/                         渲染产物：DOCX / JSON / PDF
+deliverables/                 渲染产物：DOCX / JSON / PDF
 evidence/                     校验、构建、复核、测试的真实运行日志
 ```
 
@@ -50,10 +50,10 @@ python scripts/check.py --ac AC3
 python scripts/check.py --json evidence/check-all.json
 
 # 成品复核：回读 DOCX，自动发现同名 PDF 并核对版面
-python scripts/verify_docx.py dist/brand-personality-v1.docx
+python scripts/verify_docx.py deliverables/brand-personality-v1.docx
 
 # 版面检查：分页字符量与越界文本块
-python scripts/render_report.py dist/brand-personality-v1.pdf
+python scripts/render_report.py deliverables/brand-personality-v1.pdf
 
 # 回归测试（含负向对照：破坏规范必须让验收判定变红）
 python -m pytest

@@ -1,4 +1,4 @@
-## command: python scripts/render_report.py dist/brand-personality-v1.pdf
+## command: python scripts/render_report.py deliverables/brand-personality-v1.pdf
 page 1: chars=196
 page 2: chars=224
 page 3: chars=560

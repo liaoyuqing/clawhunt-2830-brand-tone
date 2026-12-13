@@ -92,7 +92,7 @@ ClawHunt 2830 验收条款取证记录
 
 - 全量校验（AC1-AC3 汇总，JSON 落盘 evidence/check-all.json）｜命令：python scripts/check.py --json evidence/check-all.json｜｜证据：evidence/05-check-all.txt
 - 构建：DOCX / Markdown / JSON / PDF｜命令：python scripts/build.py --pdf｜｜证据：evidence/06-build.txt
-- 成品复核：回读 DOCX 与 PDF 逐条核对｜命令：python scripts/verify_docx.py dist/brand-personality-v1.docx｜｜证据：evidence/07-verify.txt
-- 版面检查：分页字符量与越界文本块｜命令：python scripts/render_report.py dist/brand-personality-v1.pdf｜｜证据：evidence/08-layout.txt
+- 成品复核：回读 DOCX 与 PDF 逐条核对｜命令：python scripts/verify_docx.py deliverables/brand-personality-v1.docx｜｜证据：evidence/07-verify.txt
+- 版面检查：分页字符量与越界文本块｜命令：python scripts/render_report.py deliverables/brand-personality-v1.pdf｜｜证据：evidence/08-layout.txt
 - 回归测试：36 项｜命令：python -m pytest｜｜证据：evidence/09-pytest.txt
 - 负向对照：破坏规范必须变红｜命令：python -m pytest tests/test_negative_controls.py -v｜｜证据：evidence/10-pytest-negative.txt

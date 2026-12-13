@@ -71,7 +71,7 @@ def convert_pdf(soffice: str, docx_path: Path, out_dir: Path) -> Path:
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="生成品牌个性文档")
     parser.add_argument("--spec", default=str(ROOT / "brand" / "personality.yaml"))
-    parser.add_argument("--out", default=str(ROOT / "dist"), help="DOCX 与 JSON 输出目录")
+    parser.add_argument("--out", default=str(ROOT / "deliverables"), help="DOCX 与 JSON 输出目录")
     parser.add_argument("--md", default=str(ROOT / "docs" / "brand-personality.md"))
     parser.add_argument("--pdf", action="store_true", help="同时用 LibreOffice 生成 PDF")
     args = parser.parse_args(argv)

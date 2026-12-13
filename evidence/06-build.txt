@@ -1,10 +1,10 @@
 ## command: python scripts/build.py --pdf
 构建完成
 规范文件：brand/personality.yaml
-DOCX：dist/brand-personality-v1.docx（52210 字节）
+DOCX：deliverables/brand-personality-v1.docx（52210 字节）
 Markdown：docs/brand-personality.md（19908 字节）
-JSON：dist/brand-personality.json（20749 字节）
-PDF：dist/brand-personality-v1.pdf（1222899 字节）
+JSON：deliverables/brand-personality.json（20749 字节）
+PDF：deliverables/brand-personality-v1.pdf（1222899 字节）
 统计：关键词 4 个；是 12 / 不是 12；正例 8 / 反例 8；场景 5 个；语气要点 15 条；例句 21 条
 RESULT: OK
 ## exit code: 0

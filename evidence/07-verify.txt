@@ -1,4 +1,4 @@
-## command: python scripts/verify_docx.py dist/brand-personality-v1.docx
+## command: python scripts/verify_docx.py deliverables/brand-personality-v1.docx
 通过  DOCX 结构：段落 140 / 表格 15 / 字符 6916
 通过  横向页面：横向节 1 个 / 总节 3 个
 通过  关键词 可靠：标题与正文可检索
