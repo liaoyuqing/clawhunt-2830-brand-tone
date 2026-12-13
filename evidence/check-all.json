@@ -1,0 +1,99 @@
+{
+  "spec": "brand/personality.yaml",
+  "ok": true,
+  "counts": {
+    "keywords": 4,
+    "is_items": 12,
+    "is_not_items": 12,
+    "expressions": 12,
+    "positive": 8,
+    "negative": 8,
+    "examples": 21,
+    "scenarios": 5,
+    "tone_points": 15,
+    "tone_avoid": 19,
+    "rules": 6,
+    "replacements": 8,
+    "limits": 5
+  },
+  "findings": [
+    {
+      "ac": "AC1",
+      "item": "2.1 可靠",
+      "ok": true,
+      "detail": "是 3 条 / 不是 3 条 / 正例 2 条 / 反例 2 条"
+    },
+    {
+      "ac": "AC1",
+      "item": "2.2 敏锐",
+      "ok": true,
+      "detail": "是 3 条 / 不是 3 条 / 正例 2 条 / 反例 2 条"
+    },
+    {
+      "ac": "AC1",
+      "item": "2.3 温度",
+      "ok": true,
+      "detail": "是 3 条 / 不是 3 条 / 正例 2 条 / 反例 2 条"
+    },
+    {
+      "ac": "AC1",
+      "item": "2.4 克制",
+      "ok": true,
+      "detail": "是 3 条 / 不是 3 条 / 正例 2 条 / 反例 2 条"
+    },
+    {
+      "ac": "AC1",
+      "item": "关键词总数",
+      "ok": true,
+      "detail": "4 个关键词"
+    },
+    {
+      "ac": "AC2",
+      "item": "场景覆盖",
+      "ok": true,
+      "detail": "招商邀约、会员通知、活动宣传、客服回复、投诉处理"
+    },
+    {
+      "ac": "AC2",
+      "item": "场景 招商邀约",
+      "ok": true,
+      "detail": "语气要点 3 条 / 禁用表达 3 条 / 示例 1 条"
+    },
+    {
+      "ac": "AC2",
+      "item": "场景 会员通知",
+      "ok": true,
+      "detail": "语气要点 3 条 / 禁用表达 4 条 / 示例 1 条"
+    },
+    {
+      "ac": "AC2",
+      "item": "场景 活动宣传",
+      "ok": true,
+      "detail": "语气要点 3 条 / 禁用表达 4 条 / 示例 1 条"
+    },
+    {
+      "ac": "AC2",
+      "item": "场景 客服回复",
+      "ok": true,
+      "detail": "语气要点 3 条 / 禁用表达 4 条 / 示例 1 条"
+    },
+    {
+      "ac": "AC2",
+      "item": "场景 投诉处理",
+      "ok": true,
+      "detail": "语气要点 3 条 / 禁用表达 4 条 / 示例 1 条"
+    },
+    {
+      "ac": "AC3",
+      "item": "虚构标注",
+      "ok": true,
+      "detail": "21/21 条例句带虚构场景标注"
+    },
+    {
+      "ac": "AC3",
+      "item": "真实主体与个人信息",
+      "ok": true,
+      "detail": "命中 0 条"
+    }
+  ]
+}

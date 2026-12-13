@@ -1,0 +1,98 @@
+ClawHunt 2830 验收条款取证记录
+
+本记录由 evidence/ 目录下真实运行日志汇总生成，命令、输出与退出码均来自实际执行，未手工改写。
+
+## AC1 4 个关键词各有「是 / 不是」与正反例句
+
+- 命令：python scripts/check.py --ac AC1
+
+- 实际输出：
+
+  品牌规范校验
+  规范文件：brand/personality.yaml
+  
+  条款    检查项                     结论    说明
+  AC1   2.1 可靠                  通过    是 3 条 / 不是 3 条 / 正例 2 条 / 反例 2 条
+  AC1   2.2 敏锐                  通过    是 3 条 / 不是 3 条 / 正例 2 条 / 反例 2 条
+  AC1   2.3 温度                  通过    是 3 条 / 不是 3 条 / 正例 2 条 / 反例 2 条
+  AC1   2.4 克制                  通过    是 3 条 / 不是 3 条 / 正例 2 条 / 反例 2 条
+  AC1   关键词总数                   通过    4 个关键词
+  
+  AC1 关键词：4 个；是 12 条 / 不是 12 条；正例 8 条 / 反例 8 条；文案表现 12 条
+  AC2 场景：5 个；语气要点 15 条；禁用表达 19 条
+  AC3 例句：21 条；虚构标注与真实主体扫描见上表
+  
+  RESULT: PASS
+
+
+- 结论：通过（0）
+
+- 证据：evidence/02-check-ac1.txt
+
+
+
+
+## AC2 场景语气表覆盖 5 种场景
+
+- 命令：python scripts/check.py --ac AC2
+
+- 实际输出：
+
+  品牌规范校验
+  规范文件：brand/personality.yaml
+  
+  条款    检查项                     结论    说明
+  AC2   场景覆盖                    通过    招商邀约、会员通知、活动宣传、客服回复、投诉处理
+  AC2   场景 招商邀约                 通过    语气要点 3 条 / 禁用表达 3 条 / 示例 1 条
+  AC2   场景 会员通知                 通过    语气要点 3 条 / 禁用表达 4 条 / 示例 1 条
+  AC2   场景 活动宣传                 通过    语气要点 3 条 / 禁用表达 4 条 / 示例 1 条
+  AC2   场景 客服回复                 通过    语气要点 3 条 / 禁用表达 4 条 / 示例 1 条
+  AC2   场景 投诉处理                 通过    语气要点 3 条 / 禁用表达 4 条 / 示例 1 条
+  
+  AC1 关键词：4 个；是 12 条 / 不是 12 条；正例 8 条 / 反例 8 条；文案表现 12 条
+  AC2 场景：5 个；语气要点 15 条；禁用表达 19 条
+  AC3 例句：21 条；虚构标注与真实主体扫描见上表
+  
+  RESULT: PASS
+
+
+- 结论：通过（0）
+
+- 证据：evidence/03-check-ac2.txt
+
+
+
+
+## AC3 例句全部为虚构场景
+
+- 命令：python scripts/check.py --ac AC3
+
+- 实际输出：
+
+  品牌规范校验
+  规范文件：brand/personality.yaml
+  
+  条款    检查项                     结论    说明
+  AC3   虚构标注                    通过    21/21 条例句带虚构场景标注
+  AC3   真实主体与个人信息               通过    命中 0 条
+  
+  AC1 关键词：4 个；是 12 条 / 不是 12 条；正例 8 条 / 反例 8 条；文案表现 12 条
+  AC2 场景：5 个；语气要点 15 条；禁用表达 19 条
+  AC3 例句：21 条；虚构标注与真实主体扫描见上表
+  
+  RESULT: PASS
+
+
+- 结论：通过（0）
+
+- 证据：evidence/04-check-ac3.txt
+
+
+
+
+- 全量校验（AC1-AC3 汇总，JSON 落盘 evidence/check-all.json）｜命令：python scripts/check.py --json evidence/check-all.json｜｜证据：evidence/05-check-all.txt
+- 构建：DOCX / Markdown / JSON / PDF｜命令：python scripts/build.py --pdf｜｜证据：evidence/06-build.txt
+- 成品复核：回读 DOCX 与 PDF 逐条核对｜命令：python scripts/verify_docx.py dist/brand-personality-v1.docx｜｜证据：evidence/07-verify.txt
+- 版面检查：分页字符量与越界文本块｜命令：python scripts/render_report.py dist/brand-personality-v1.pdf｜｜证据：evidence/08-layout.txt
+- 回归测试：36 项｜命令：python -m pytest｜｜证据：evidence/09-pytest.txt
+- 负向对照：破坏规范必须变红｜命令：python -m pytest tests/test_negative_controls.py -v｜｜证据：evidence/10-pytest-negative.txt

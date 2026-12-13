@@ -1,0 +1,14 @@
+## command: python scripts/check.py --ac AC3
+品牌规范校验
+规范文件：brand/personality.yaml
+
+条款    检查项                     结论    说明
+AC3   虚构标注                    通过    21/21 条例句带虚构场景标注
+AC3   真实主体与个人信息               通过    命中 0 条
+
+AC1 关键词：4 个；是 12 条 / 不是 12 条；正例 8 条 / 反例 8 条；文案表现 12 条
+AC2 场景：5 个；语气要点 15 条；禁用表达 19 条
+AC3 例句：21 条；虚构标注与真实主体扫描见上表
+
+RESULT: PASS
+## exit code: 0

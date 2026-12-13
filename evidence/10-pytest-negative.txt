@@ -1,0 +1,14 @@
+## 注：pytest 输出中的 rootdir 为交付机绝对路径，按交付卫生要求以 <repo> 替代，其余输出未改动。
+## command: python -m pytest tests/test_negative_controls.py -v
+============================= test session starts =============================
+platform win32 -- Python 3.11.9, pytest-8.3.4, pluggy-1.7.0
+Using --randomly-seed=2902122768
+rootdir: <repo>
+configfile: pyproject.toml
+plugins: hypothesis-6.170.27, cov-6.0.0, html-4.2.0, metadata-3.1.1, playwright-0.10.0, randomly-3.16.0, rerunfailures-16.7, timeout-2.3.1, xdist-3.6.1, schemathesis-4.35.0, Faker-40.69.0, anyio-4.15.1, hydra-core-1.3.2, typeguard-4.5.2
+collected 6 items
+
+tests\test_negative_controls.py ......                                   [100%]
+
+============================== 6 passed in 0.27s ==============================
+## exit code: 0

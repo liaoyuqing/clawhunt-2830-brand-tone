@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "brand-personality-spec"
+version = "1.0.0"
+description = "会员空间平台品牌个性与语气规范：YAML 单一事实源，生成 DOCX / Markdown / JSON"
+requires-python = ">=3.11"
+dependencies = [
+  "python-docx==1.2.0",
+  "PyYAML==6.0.4",
+]
+
+[project.optional-dependencies]
+test = ["pytest==8.3.4", "pypdf==6.1.1"]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-q -p no:asyncio"

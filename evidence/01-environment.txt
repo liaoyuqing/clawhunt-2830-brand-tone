@@ -1,0 +1,14 @@
+## command: python --version
+Python 3.11.9
+## command: python -c "import docx, yaml, pytest, pypdf, fitz; print versions"
+python-docx 1.2.0
+PyYAML 6.0.4
+pytest 8.3.4
+pypdf 6.1.1
+PyMuPDF ('1.26.5', '1.26.10', None)
+## command: git --version
+git version 2.54.0.windows.1
+## command: node --version
+v26.13.1
+## command: python scripts/build.py --pdf  (PDF conversion exercises LibreOffice headless)
+LibreOffice 无独立版本命令可离线返回，PDF 转换在构建证据 06-build.txt 中实测可用
